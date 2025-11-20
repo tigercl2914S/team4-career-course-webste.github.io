@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Career Explorer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+  <nav>
+    <div class="logo">Career<span>Guide</span></div>
+    <ul>
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#careers">Careers</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="hero">
+  <h1>Discover Your Future Career</h1>
+  <p>Interactive courses, detailed guidance, and mastery tips for every job.</p>
+  <a href="#careers" class="btn">Explore Careers</a>
+</section>
+
+<!-- CAREER CARDS -->
+<div class="container" id="careers">
+  <h2 class="page-title">Choose a Career</h2>
+  <div class="career-grid" id="careerCards"></div>
+</div>
+
+<!-- MODAL -->
+<div id="careerModal" class="modal">
+  <div class="modal-content">
+    <span class="close-btn" onclick="closeModal()">×</span>
+    <h2 id="careerTitle"></h2>
+    <p id="careerDescription"></p>
+    <div id="modalCourses" class="course-grid"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
